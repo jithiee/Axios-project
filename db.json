@@ -1,0 +1,88 @@
+{
+  "students": [
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 1
+    },
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 2
+    },
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 3
+    },
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 5
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 6
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 7
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 8
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 9
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 10
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 11
+    },
+    {
+      "name": "jithin",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 12
+    },
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 13
+    },
+    {
+      "name": "riya",
+      "email": "riya@gmail.com",
+      "course": "node js",
+      "id": 14
+    },
+    {
+      "name": "joy davi",
+      "email": "ajoy@gmail.com",
+      "course": "new course",
+      "id": 15
+    }
+  ]
+}
