@@ -23,15 +23,16 @@ function App() {
   
 useEffect(()=>{
   fetchData()
-},[])
+},[datas])
 
 
 const deleteData =async(id)=>{
   try{
       const is_confirm = window.confirm("Are you sure this data delete ?")
+    
       if(is_confirm){
           await api.delete(`/students/${id}`)
-          fetchData()
+          // fetchData()
       }
       
   }catch(err){
@@ -52,20 +53,47 @@ const handleChange =(e)=>{
 
 const handleSubmit= async(e)=>{
     e.preventDefault()
-    const res =  await api.post("/students" , formData)
-    setFormData({
-      name : '',
-      email :'',
-      course :''
-    })
+
+    if(editId){
+      await api.put(`/students/${editId}`, formData)
+      setEditID(null)
+
+       setFormData({
+          name : '',
+          email :'',
+          course :''
+        })
+
+        alert("data updated ...")
+      // fetchData()
+    }else{
+         const res =  await api.post("/students" , formData)
+        setFormData({
+          name : '',
+          email :'',
+          course :''
+        })
 
    console.log(res);
    
 
     alert('new student created succussfuly!')
-    fetchData()
+    // fetchData()
 }
 
+    }
+
+    
+
+const editData =(student)=>{
+   setFormData({
+    name : student.name,
+    email : student.email ,
+    course :student.course
+   })
+
+   setEditID(student.id)
+}
 
 
   return (
@@ -105,7 +133,7 @@ const handleSubmit= async(e)=>{
 
         /> <br /> <br />
 
-     <button type="submit">submit</button>
+     <button type="submit">{editId ? "update" : 'create'}</button>
 
   <hr />
    </form>
@@ -122,6 +150,7 @@ const handleSubmit= async(e)=>{
             <p>{item.email}</p>
             <p>{item.course}</p>
             <button onClick={()=>deleteData(item.id)} >delete</button>
+            <button onClick={()=> editData(item)} >edit</button>
             <hr />
           
           </li>
